@@ -3,7 +3,7 @@ run-name: ${{ github.actor }} - HW2 (${{ github.event_name }})
 on:
   push:
     branches: [ main ]
-    workflow_dispatch:
+  workflow_dispatch:
 jobs:
   info:
     runs-on: ubuntu-latest
